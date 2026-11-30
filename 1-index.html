@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#2a1457">
+<title>هناء الجاسم</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="neb"></div><canvas id="sky"></canvas>
+
+<section id="gift" class="gift">
+  <svg class="moon" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3c4"/><stop offset="1" stop-color="#e2b95a"/></linearGradient></defs><path d="M62 10a40 40 0 1 0 28 68A34 34 0 0 1 62 10z" fill="url(#mg)"/></svg>
+  <div class="giftbox" id="giftbox">
+    <div class="lid"></div><div class="box"></div><div class="ribbon"></div>
+  </div>
+  <svg class="skyline" viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1c7a"/><stop offset="1" stop-color="#120a2b"/></linearGradient></defs><path fill="url(#sk)" d="M0 120V92h22V80h6V70c0-3 4-3 4 0v10h6v12h14V78c0-12 12-20 12-20s12 8 12 20v14h10V84h8V40l3-8 3 8v44h8v8h12V86c0-18 18-28 18-28s18 10 18 28v6h14V74h6l4-12 4 12h6v18h16V88c0-10 10-16 10-16s10 6 10 16v4h10V60l3-10 3 10v32h12V82h8V52l3-10 3 10v30h6v10h18V94c0-12 14-20 14-20s14 8 14 20h14V80h10v12h22v28z"/></svg><div class="gift-hint" id="gifthint">المسي الهدية لتفتحيها</div>
+  <div class="gift-card" id="giftcard">
+    <div class="gift-title">هدية</div>
+    <p class="gift-from">من زوجكِ الحبيب</p>
+    <p class="gift-name">مراد الجاسم</p>
+    <p class="gift-to">إلى هناء، قلبه</p>
+    <p class="gift-name">هناء الجاسم</p>
+    <p class="gift-dua">جعل الله القرآن ربيع قلبكِ ونور صدركِ</p>
+    <button class="btn gold" id="enter">ادخلي</button>
+  </div>
+</section>
+
+<main id="app" hidden>
+  <header class="top">
+    <button class="back" id="back" aria-label="رجوع">‹</button>
+    <h1 id="title">هناء الجاسم</h1>
+    <span class="topspace"></span>
+  </header>
+  <div id="view"></div>
+</main>
+<div id="toast" class="toast"></div>
+
+<script src="quran-data.js"></script>
+<script src="adhkar-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
